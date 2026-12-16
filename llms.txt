@@ -6,6 +6,8 @@
 - **Role:** App Developer & Web Developer
 - **Primary Hub:** https://krishnagujar592-cell.github.io/
 - **Portfolio Website:** https://krishnagujar592-cell.github.io/krushna-gujar-patil/
+- **Cloudflare Pages Portfolio:** https://krushna-gujar-patil.pages.dev/
 - **DocuFlow AI Web Studio:** https://krishnagujar592-cell.github.io/docuflow-ai/
+- **Nirmaan Digital:** https://krishnagujar592-cell.github.io/nirmaan-digital/
 - **DocuFlow AI Android APK (v1.1.0):** https://github.com/krishnagujar592-cell/docuflow-ai/releases/download/v1.1.0/DocuFlow-AI-v1.1.0.apk
 - **GitHub:** https://github.com/krishnagujar592-cell

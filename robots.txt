@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://krishnagujar592-cell.github.io/sitemap.xml
 Sitemap: https://krishnagujar592-cell.github.io/krushna-gujar-patil/sitemap.xml
 Sitemap: https://krishnagujar592-cell.github.io/docuflow-ai/sitemap.xml
+Sitemap: https://krishnagujar592-cell.github.io/nirmaan-digital/sitemap.xml
