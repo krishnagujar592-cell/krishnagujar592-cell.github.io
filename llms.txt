@@ -8,7 +8,5 @@
 - **Primary Portfolio (Firebase Hosting):** https://website-prosonal.web.app/
 - **Portfolio Website (GitHub Pages):** https://krishnagujar592-cell.github.io/krushna-gujar-patil/
 - **Cloudflare Pages Portfolio:** https://krushna-gujar-patil.pages.dev/
-- **Krushna Tools (Web App / PWA):** https://krishnagujar592-cell.github.io/krushna-tools/
-- **Krushna Tools Repository:** https://github.com/krishnagujar592-cell/krushna-tools
 - **Nirmaan Digital:** https://krishnagujar592-cell.github.io/nirmaan-digital/
 - **GitHub:** https://github.com/krishnagujar592-cell
